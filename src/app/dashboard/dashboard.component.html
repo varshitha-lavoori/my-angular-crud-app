@@ -1,0 +1,32 @@
+<div class="dashboard-container">
+  <div class="dashboard-header">
+    <h2>Dashboard</h2>
+    <button class="logout-btn" routerLink="/login">Logout</button>
+  </div>
+
+  <div class="card">
+    <input type="text" [(ngModel)]="newItem" placeholder="Enter item" />
+
+    <button class="add-btn" *ngIf="editIndex === null" (click)="addItem()">
+      Add
+    </button>
+
+    <button
+      class="update-btn"
+      *ngIf="editIndex !== null"
+      (click)="updateItem()"
+    >
+      Update
+    </button>
+
+    <ul>
+      <li *ngFor="let item of items; let i = index">
+        {{ item }}
+        <div>
+          <button (click)="editItem(i)">Edit</button>
+          <button class="delete-btn" (click)="deleteItem(i)">Delete</button>
+        </div>
+      </li>
+    </ul>
+  </div>
+</div>

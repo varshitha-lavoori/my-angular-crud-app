@@ -1,0 +1,18 @@
+<div class="login-container">
+  <div class="login-card">
+    <h2>Admin Login</h2>
+    <p>Please enter your credentials</p>
+
+    <input type="text" placeholder="Username" [(ngModel)]="username" />
+    <input type="password" placeholder="Password" [(ngModel)]="password" />
+
+    <div class="captcha-box">
+      <span class="captcha-text">{{ generatedCaptcha }}</span>
+      <button type="button" (click)="generateCaptcha()">↻</button>
+    </div>
+
+    <input type="text" placeholder="Enter Captcha" [(ngModel)]="captcha" />
+
+    <button (click)="login()">Login</button>
+  </div>
+</div>

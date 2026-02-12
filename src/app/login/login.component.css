@@ -1,0 +1,80 @@
+/* Page layout */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eef1f5;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* Card */
+.login-card {
+  background: #ffffff;
+  width: 380px;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+.login-card h2 {
+  text-align: center;
+  margin-bottom: 0.3rem;
+  color: #1f2937;
+}
+
+.login-card p {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+/* Inputs */
+.login-card input {
+  width: 100%;
+  padding: 0.65rem;
+  margin-bottom: 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  font-size: 0.9rem;
+}
+
+.login-card input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* Captcha */
+.captcha-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f3f4f6;
+  padding: 0.5rem;
+  border-radius: 5px;
+  margin-bottom: 0.5rem;
+}
+
+.captcha-text {
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #374151;
+}
+
+/* Button */
+.login-card button {
+  width: 100%;
+  padding: 0.7rem;
+  background: #2563eb;
+  border: none;
+  border-radius: 5px;
+  color: #ffffff;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.login-card button:hover {
+  background: #1e40af;
+}
